@@ -27,8 +27,7 @@ class BotController:
 
 if __name__ == "__main__":
     credentials = [
-        ("account1", "password1", "session1.json"),
-        ("account2", "password2", "session2.json"),
+        ("marshal_jon333", "dollar@1357", "session1.json")
     ]
 
     controller = BotController(credentials)
